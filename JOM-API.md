@@ -1,8 +1,8 @@
 The JOM("JSON Object Model") is defined from four key interfaces:
-* `JSONNode` - This is the tagging base interface that JSON Object and JSON Array classes inherit from
-* `JSONObject` - Represents a JSON object (data wrapped in `{` and `}` in JSON notation)
-* `JSONArray` - Represents a JSON array (data wrapped in `[` and `]` in JSON notation)
-* `JSONValue<T>` - Represents a value contained in either `JSONObject` or `JSONArray`. The generic interface allows for any value to be represented.  
+* [`JSONNode`](https://github.com/xmljim/JSON-JEP/blob/master/src/main/java/org/ghotibeaun/json/JSONNode.java) - This is the tagging base interface that JSON Object and JSON Array classes inherit from
+* [`JSONObject`](https://github.com/xmljim/JSON-JEP/blob/master/src/main/java/org/ghotibeaun/json/JSONObject.java) - Represents a JSON object (data wrapped in `{` and `}` in JSON notation)
+* [`JSONArray`](https://github.com/xmljim/JSON-JEP/blob/master/src/main/java/org/ghotibeaun/json/JSONArray.java) - Represents a JSON array (data wrapped in `[` and `]` in JSON notation)
+* [`JSONValue<T>`](https://github.com/xmljim/JSON-JEP/blob/master/src/main/java/org/ghotibeaun/json/JSONValue.java) - Represents a value contained in either `JSONObject` or `JSONArray`. The generic interface allows for any value to be represented.  
 
 The `JSONObject` and `JSONArray` interfaces include numerous setter and getter methods that allow you to create JSON objects easily. 
 
