@@ -6,4 +6,4 @@ In addition to JEP, there is a standard JSON Object Model that can be used to pa
 
 There is also a basic integration the [json-path](https://github.com/json-path/JsonPath) API that works with the native JOM implementation.  
 
-[Test](../Getting-Started)
+[Test](./Getting-Started)
